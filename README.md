@@ -10,6 +10,8 @@ Several Claude Code sessions working on one project overwrite each other's files
 
 New here? Read [Running a team of Claude agents safely](docs/explainer.md): plain English, no git knowledge needed. Standard library only, no model call, no key, $0.
 
+[![tests](https://github.com/cbahena22/agent-build-loop/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/cbahena22/agent-build-loop/actions/workflows/tests.yml)
+
 ![The team: a planner, two workers in their own folders, a guard, a fresh reviewer, a person who approves, then merge or undo](docs/img/team.svg)
 
 ```
